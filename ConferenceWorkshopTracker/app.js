@@ -2,27 +2,40 @@ import { resolve, formatDate, countdown } from './logic.js';
 const $ = id => document.getElementById(id);
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = value => { try { const u = new URL(value); return ['http:', 'https:'].includes(u.protocol) ? escape(u.href) : '#'; } catch { return '#'; } };
-let venues = [], area = 'all';
+let venues = [], area = 'all', statusTab = 'open';
+function deadlinePassed(value, now=Date.now()) {
+  if (!value) return false;
+  if (value.includes('T')) return Date.parse(value) <= now;
+  const date = value.slice(0,10), current = new Date(now);
+  const today = `${current.getFullYear()}-${String(current.getMonth()+1).padStart(2,'0')}-${String(current.getDate()).padStart(2,'0')}`;
+  return date < today;
+}
 function render() {
   const now = Date.now();
   const all = venues.map(v => ({...v, resolved: resolve(v)}));
+  const closedRecords = all.filter(v => deadlinePassed(v.resolved.paper, now));
+  const openRecords = all.filter(v => !deadlinePassed(v.resolved.paper, now));
   $('total').textContent = new Set(all.map(v => v.name)).size;
-  $('upcoming').textContent = all.filter(v => v.resolved.paper && new Date(v.resolved.paper).getTime() > now).length;
+  $('upcoming').textContent = all.filter(v => v.resolved.paper && !deadlinePassed(v.resolved.paper, now)).length;
   $('verified').textContent = all.filter(v => v.resolved.verified).length;
   $('last-refresh').textContent = new Date(now).toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'});
+  $('open-count').textContent = openRecords.length;
+  $('closed-count').textContent = closedRecords.length;
+  $('cards').setAttribute('aria-labelledby', `${statusTab}-tab`);
   const query = $('search').value.trim().toLowerCase();
   const type = $('venue-type').value;
   $('ranking').disabled = type === 'workshop';
   if (type === 'workshop') $('ranking').value = 'all';
   const ranking = $('ranking').value;
-  const filtered = all.filter(v => (type === 'all' || v.type === type) && (ranking === 'all' || (ranking === 'unknown' ? (!v.rank?.value || ['user-supplied','secondary-source'].includes(v.rank?.verification)) : `${v.rank?.system}:${v.rank?.value}` === ranking)) && (area === 'all' || v.area === area) && (!$('verified-only').checked || v.resolved.verified) && `${v.name} ${v.fullName} ${v.area} ${v.parentVenue?.name || ''} ${(v.cfp?.topics || []).join(' ')}`.toLowerCase().includes(query));
+  const statusRecords = statusTab === 'closed' ? closedRecords : openRecords;
+  const filtered = statusRecords.filter(v => (type === 'all' || v.type === type) && (ranking === 'all' || (ranking === 'unknown' ? (!v.rank?.value || ['user-supplied','secondary-source'].includes(v.rank?.verification)) : `${v.rank?.system}:${v.rank?.value}` === ranking)) && (area === 'all' || v.area === area) && (!$('verified-only').checked || v.resolved.verified) && `${v.name} ${v.fullName} ${v.area} ${v.parentVenue?.name || ''} ${(v.cfp?.topics || []).join(' ')}`.toLowerCase().includes(query));
   filtered.sort((a,b) => $('sort').value === 'name' ? a.name.localeCompare(b.name) : deadlineOrder(a, now) - deadlineOrder(b, now) || a.name.localeCompare(b.name));
   const journalCount = filtered.filter(v => v.type === 'journal').length;
   const workshopCount = filtered.filter(v => v.type === 'workshop' && v.workshopKind === 'individual').length;
   const programCount = filtered.filter(v => v.workshopKind === 'program').length;
   const eventCount = filtered.length - journalCount - workshopCount - programCount;
-  $('result-count').textContent = `${filtered.length} ${filtered.length === 1 ? 'tracked record' : 'tracked records'} · ${eventCount} conferences · ${workshopCount} workshops · ${programCount} workshop programs · ${journalCount} journals · ${area === 'all' ? 'All research areas' : area}`;
-  $('cards').innerHTML = filtered.length ? groupedCards(filtered) : '<div class="empty"><h2>No matching venues</h2><p>Try another search or clear your filters.</p><button id="reset">Clear filters</button></div>';
+  $('result-count').textContent = `${filtered.length} ${filtered.length === 1 ? 'tracked record' : 'tracked records'} · ${statusTab === 'closed' ? 'Closed submission deadlines' : 'Open, upcoming, or not yet announced'} · ${eventCount} conferences · ${workshopCount} workshops · ${programCount} workshop programs · ${journalCount} journals · ${area === 'all' ? 'All research areas' : area}`;
+  $('cards').innerHTML = filtered.length ? groupedCards(filtered) : `<div class="empty"><h2>No ${statusTab === 'closed' ? 'closed' : 'open'} venues match these filters</h2><p>Try another search or clear the filters.</p><button id="reset">Clear filters</button></div>`;
   $('reset')?.addEventListener('click', () => { $('search').value=''; $('verified-only').checked=false; $('ranking').value='all'; $('venue-type').value='all'; setArea('all'); });
 }
 function deadlineOrder(v, now) { const time = Date.parse(v.resolved.paper); return Number.isFinite(time) ? (time < now ? time + 1e13 : time) : Infinity; }
@@ -37,14 +50,14 @@ function groupedCards(records) {
   return section('Conferences', records.filter(v => v.type === 'conference')) + workshopGroups + section('Journals', records.filter(v => v.type === 'journal'));
 }
 function card(v) {
-  const r = v.resolved, status = v.type === 'journal' && !r.paper ? {value:'Journal',label:'See submission policy'} : v.workshopKind === 'program' ? {value: 'Program', label: 'Check individual CFP'} : countdown(r.paper), kind = v.area === 'NLP' ? 'nlp' : v.area === 'Machine Learning' ? 'ml' : '';
+  const r = v.resolved, closed = deadlinePassed(r.paper), status = closed ? {value:'Closed',label:'Submission deadline passed'} : v.type === 'journal' && !r.paper ? {value:'Journal',label:'See submission policy'} : v.workshopKind === 'program' ? {value: 'Program', label: 'Check individual CFP'} : countdown(r.paper), kind = v.area === 'NLP' ? 'nlp' : v.area === 'Machine Learning' ? 'ml' : '';
   const date = (label, value) => `<div><dt>${label}</dt><dd>${escape(formatDate(value))}</dd></div>`;
   const observations = (v.observations || []).map(s => `<div class="source-row"><a href="${safeUrl(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.name)} ↗</a><span>${s.paper ? escape(formatDate(s.paper)) : 'No paper date'} · checked ${escape(s.checked || 'not recorded')}</span></div>`).join('');
   const commitmentLabel = v.type === 'workshop' ? 'ARR workshop commitment' : 'Conference commitment';
   const c = v.cfp || {};
   const venueParts = [c.venue, c.location].filter(x => x && !/not recorded|not announced/i.test(x));
   const venue = [...new Set(venueParts)].join(', ') || 'Not announced';
-  return `<article class="venue"><div class="venue-main"><div><div class="venue-top"><h2><a href="${safeUrl(v.url)}" target="_blank" rel="noopener noreferrer">${escape(v.name)} <span class="year">${escape(v.year || '')}</span></a></h2><span class="area ${kind}">${escape(v.area)}</span>${rankBadge(v)}</div><p class="fullname">${escape(v.fullName)}</p>${v.dateStatus === 'time-unclear' ? '<p class="cycle-label">Source has conflicting weekday/time wording; see verification details.</p>' : ''}${v.cycle ? `<p class="cycle-label">${escape(v.cycle)}</p>` : ''}${v.type === 'journal' ? journalSummary(v) : ''}<span class="badge ${r.verified ? 'good' : 'pending'}">${v.workshopKind === 'program' ? 'Official program timeline · individual CFP pending' : v.dateStatus === 'time-unclear' ? 'Date checked · cutoff unclear' : r.verified ? '✓ Officially checked' : 'Needs verification'}</span></div><div class="countdown ${status.soon ? 'soon' : ''}"><strong>${escape(status.value)}</strong><small>${escape(status.label)}</small></div></div><dl class="milestones">${date('Abstract registration deadline',r.abstract)}${date(v.paperLabel || 'Paper submission deadline',r.paper)}${date('Early-reject notification',r.earlyReject)}${date('Reviews released',r.reviewsReleased)}${date('Acceptance notification',r.decision)}${date('Camera-ready deadline',r.cameraReady)}</dl><div class="date-strip"><div><span>Venue</span>${escape(venue)}</div><div><span>Submission time zone</span>${escape(v.timezone || 'See source')}</div></div><details><summary>Dates, CFP, statistics & verification</summary><div class="detail-body">${v.cycle ? `<p><strong>${escape(v.cycle)}</strong></p>` : ''}${v.note ? `<p>${escape(v.note)}</p>` : ''}${r.paper?.includes('T') ? `<p>Your local deadline: <strong>${escape(new Date(r.paper).toLocaleString(undefined,{dateStyle:'full',timeStyle:'long'}))}</strong></p>` : ''}${v.commitment ? `<p>${commitmentLabel}: ${escape(formatDate(v.commitment))}</p>` : ''}${cfpDetails(v)}${arrSchedule(v)}${r.conflict ? '<p class="conflict">Sources disagree on the paper deadline. The official observation takes precedence when available; otherwise the most recently checked observation is shown.</p>' : ''}${observations || '<p>No deadline observation recorded yet.</p>'}<p><a href="${safeUrl(v.url)}" target="_blank" rel="noopener noreferrer">Visit venue website ↗</a></p>${rankDetails(v)}${r.checked ? `<p>Last deadline check: ${escape(r.checked)}${Date.now()-Date.parse(r.checked)>30*86400000 ? ' · More than 30 days ago; recheck the CFP.' : ''}</p>` : ''}</div></details></article>`;
+  return `<article class="venue"><div class="venue-main"><div><div class="venue-top"><h2><a href="${safeUrl(v.url)}" target="_blank" rel="noopener noreferrer">${escape(v.name)} <span class="year">${escape(v.year || '')}</span></a></h2><span class="area ${kind}">${escape(v.area)}</span>${rankBadge(v)}</div><p class="fullname">${escape(v.fullName)}</p>${v.dateStatus === 'time-unclear' ? '<p class="cycle-label">Source has conflicting weekday/time wording; see verification details.</p>' : ''}${v.cycle ? `<p class="cycle-label">${escape(v.cycle)}</p>` : ''}${v.type === 'journal' ? journalSummary(v) : ''}<span class="badge ${r.verified ? 'good' : 'pending'}">${v.workshopKind === 'program' ? 'Official program timeline · individual CFP pending' : v.dateStatus === 'time-unclear' ? 'Date checked · cutoff unclear' : r.verified ? '✓ Officially checked' : 'Needs verification'}</span></div><div class="countdown ${status.soon ? 'soon' : ''} ${closed ? 'closed' : ''}"><strong>${escape(status.value)}</strong><small>${escape(status.label)}</small></div></div><dl class="milestones">${date('Abstract registration deadline',r.abstract)}${date(v.paperLabel || 'Paper submission deadline',r.paper)}${date('Early-reject notification',r.earlyReject)}${date('Reviews released',r.reviewsReleased)}${date('Acceptance notification',r.decision)}${date('Camera-ready deadline',r.cameraReady)}</dl><div class="date-strip"><div><span>Venue</span>${escape(venue)}</div><div><span>Submission time zone</span>${escape(v.timezone || 'See source')}</div></div><details><summary>Dates, CFP, statistics & verification</summary><div class="detail-body">${v.cycle ? `<p><strong>${escape(v.cycle)}</strong></p>` : ''}${v.note ? `<p>${escape(v.note)}</p>` : ''}${r.paper?.includes('T') ? `<p>Your local deadline: <strong>${escape(new Date(r.paper).toLocaleString(undefined,{dateStyle:'full',timeStyle:'long'}))}</strong></p>` : ''}${v.commitment ? `<p>${commitmentLabel}: ${escape(formatDate(v.commitment))}</p>` : ''}${cfpDetails(v)}${arrSchedule(v)}${r.conflict ? '<p class="conflict">Sources disagree on the paper deadline. The official observation takes precedence when available; otherwise the most recently checked observation is shown.</p>' : ''}${observations || '<p>No deadline observation recorded yet.</p>'}<p><a href="${safeUrl(v.url)}" target="_blank" rel="noopener noreferrer">Visit venue website ↗</a></p>${rankDetails(v)}${r.checked ? `<p>Last deadline check: ${escape(r.checked)}${Date.now()-Date.parse(r.checked)>30*86400000 ? ' · More than 30 days ago; recheck the CFP.' : ''}</p>` : ''}</div></details></article>`;
 }
 function cfpDetails(v) {
   const c = v.cfp;
@@ -88,6 +101,22 @@ function rankDetails(v) {
   return `<section class="ranking-details"><h3>${heading}</h3><p><strong>${escape(rank.value || rank.status || 'Not verified')}</strong> · ${escape(rank.edition)}</p>${parent}${rank.category ? `<p>Category / scope: ${escape(rank.category)}</p>` : ''}${rank.system === 'SCImago' ? `<p>SJR score: ${escape(rank.sjr ?? 'Not recorded')} · Metric year: ${escape(rank.metricYear ?? 'Not recorded')}</p>` : ''}${rank.note ? `<p>${escape(rank.note)}</p>` : ''}${rank.officialUrl ? `<p><a href="${safeUrl(rank.officialUrl)}" target="_blank" rel="noopener noreferrer">Official SCImago record ↗</a></p>` : ''}<p><a href="${safeUrl(rank.url)}" target="_blank" rel="noopener noreferrer">Ranking source ↗</a> · ${verification}</p></section>`;
 }
 function setArea(value) { area=value; document.querySelectorAll('[data-area]').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.area === area)));render(); }
+function setStatusTab(value) {
+  statusTab=value;
+  document.querySelectorAll('[data-deadline-tab]').forEach(b=>{const selected=b.dataset.deadlineTab===statusTab;b.setAttribute('aria-selected',String(selected));b.tabIndex=selected?0:-1;});
+  render();
+}
+document.querySelectorAll('[data-deadline-tab]').forEach((button,index,buttons)=>{
+  button.addEventListener('click',()=>setStatusTab(button.dataset.deadlineTab));
+  button.addEventListener('keydown',e=>{
+    let target=null;
+    if(e.key==='ArrowRight')target=buttons[(index+1)%buttons.length];
+    else if(e.key==='ArrowLeft')target=buttons[(index+buttons.length-1)%buttons.length];
+    else if(e.key==='Home')target=buttons[0];
+    else if(e.key==='End')target=buttons[buttons.length-1];
+    if(target){e.preventDefault();setStatusTab(target.dataset.deadlineTab);target.focus();}
+  });
+});
 $('areas').addEventListener('click', e => { const b=e.target.closest('[data-area]'); if(b) setArea(b.dataset.area); });
 ['search','sort','verified-only','ranking','venue-type'].forEach(id => $(id).addEventListener(id==='search' ? 'input' : 'change', render));
 function load() {

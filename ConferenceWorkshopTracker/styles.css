@@ -15,3 +15,11 @@
 .deadline-identity{display:flex;flex-direction:column;align-items:center;gap:12px;flex-shrink:0}
 .deadline-logo{display:block;width:180px;max-width:100%;height:auto}
 @media(max-width:600px){.heading{flex-wrap:wrap;gap:20px}.deadline-logo{width:140px}.deadline-identity{align-items:flex-start}}
+
+.deadline-tabs{display:flex;gap:6px;margin:6px 0 18px;border-bottom:1px solid var(--line)}
+.deadline-tabs button{display:inline-flex;align-items:center;gap:9px;padding:12px 15px;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--muted);font-size:14px;font-weight:600}
+.deadline-tabs button[aria-selected=true]{border-bottom-color:#416c62;color:#20323b}
+.deadline-tabs button span{min-width:24px;padding:2px 7px;border-radius:20px;background:#e9eef0;color:#52636d;font-size:12px;text-align:center}
+.deadline-tabs button[aria-selected=true] span{background:#edf5e7;color:#396246}
+.countdown.closed strong{color:#963d35}
+@media(max-width:500px){.deadline-tabs button{flex:1;justify-content:center;padding:11px 8px;font-size:13px}}

@@ -72,67 +72,6 @@
     }
   },
   {
-    "id": "usenix-security-2027-cycle-1",
-    "name": "USENIX Security",
-    "fullName": "USENIX Security Symposium",
-    "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
-    "area": "Security & Privacy",
-    "observations": [
-      {
-        "name": "Official USENIX Security '27 CFP · Cycle 1",
-        "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": "2026-08-18T23:59:59-12:00",
-        "paper": "2026-08-25T23:59:59-12:00",
-        "earlyReject": "2026-10-06T23:59:59-12:00",
-        "reviewsReleased": null,
-        "decision": "2026-12-03T23:59:59-12:00",
-        "cameraReady": "2027-01-14T23:59:59-12:00"
-      }
-    ],
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Cycle 1",
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A*",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/1841/",
-      "checked": "2026-09-14",
-      "matchedTitle": "Usenix Security Symposium"
-    },
-    "note": "Official USENIX Security '27 CFP lists two review cycles. This record tracks Cycle 1. Submission artifacts are due August 28, 2026. Symposium dates: August 11-13, 2027 in Denver, CO, USA.",
-    "cfp": {
-      "topics": [
-        "computer security",
-        "privacy",
-        "systems security",
-        "usable security"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": "13-page main body; references and optional appendices excluded at submission; final camera-ready up to 20 pages",
-      "location": "Denver, CO, USA",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "USENIX proceedings",
-        "url": "https://www.usenix.org/publications/proceedings"
-      },
-      "acceptanceRate": "13.2% (2026)",
-      "submissions": "2,750 (2026)",
-      "acceptedPapers": "362 (2026)",
-      "statsSource": {
-        "label": "CS Conf Stats · USENIX Security",
-        "url": "https://csconfstats.xoveexu.com/conferences/usenix-security/"
-      },
-      "cfpSource": {
-        "label": "USENIX Security '27 CFP",
-        "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
-      }
-    }
-  },
-  {
     "id": "2",
     "name": "USENIX Security",
     "fullName": "USENIX Security Symposium",
@@ -143,7 +82,7 @@
         "name": "Official USENIX Security '27 CFP · Cycle 2",
         "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
         "authority": "official",
-        "checked": "2026-09-14",
+        "checked": "2026-12-22",
         "abstract": "2027-01-19T23:59:59-12:00",
         "paper": "2027-01-26T23:59:59-12:00",
         "earlyReject": "2027-03-09T23:59:59-12:00",
@@ -164,7 +103,7 @@
       "checked": "2026-09-14",
       "matchedTitle": "Usenix Security Symposium"
     },
-    "note": "Official USENIX Security '27 CFP lists two review cycles. This record tracks Cycle 2. Symposium dates: August 11-13, 2027 in Denver, CO, USA.",
+    "note": "Latest listed USENIX Security '27 submission cycle. Symposium dates: August 11-13, 2027 in Denver, CO, USA.",
     "cfp": {
       "topics": [
         "computer security",
@@ -190,67 +129,6 @@
       "cfpSource": {
         "label": "USENIX Security '27 CFP",
         "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
-      }
-    }
-  },
-  {
-    "id": "3",
-    "name": "CCS",
-    "fullName": "ACM Conference on Computer and Communications Security",
-    "url": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
-    "area": "Security & Privacy",
-    "observations": [
-      {
-        "name": "Official CCS 2026 CFP · Cycle A",
-        "url": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": "2026-01-07T23:59:59-12:00",
-        "paper": "2026-01-14T23:59:59-12:00",
-        "earlyReject": "2026-02-20",
-        "reviewsReleased": null,
-        "decision": "2026-04-09",
-        "cameraReady": "2026-08-09"
-      }
-    ],
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A*",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/12/",
-      "checked": "2026-09-14",
-      "matchedTitle": "ACM Conference on Computer and Communications Security"
-    },
-    "year": 2026,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Cycle A",
-    "note": "Official CCS 2026 CFP lists two review cycles. This record tracks Cycle A.",
-    "cfp": {
-      "topics": [
-        "computer and communications security",
-        "privacy",
-        "cryptography",
-        "systems security"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": "12 pages, excluding bibliography, marked appendices, and supplementary material",
-      "location": "The Hague, Netherlands",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "ACM Digital Library",
-        "url": "https://dl.acm.org/"
-      },
-      "acceptanceRate": "14.5% (2025)",
-      "submissions": "2,186 (2025)",
-      "acceptedPapers": "316 (2025)",
-      "statsSource": {
-        "label": "CS Conf Stats · CCS 2025",
-        "url": "https://csconfstats.xoveexu.com/conferences/ccs/2025/"
-      },
-      "cfpSource": {
-        "label": "ACM CCS 2026 CFP",
-        "url": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
       }
     }
   },
@@ -286,7 +164,7 @@
         "cameraReady": "2026-09-13"
       }
     ],
-    "note": "Official CCS 2026 CFP lists two review cycles. This record tracks Cycle B; online artifact deadline was May 2, 2026.",
+    "note": "Latest listed CCS 2026 submission cycle. online artifact deadline was May 2, 2026.",
     "cfp": {
       "topics": [
         "computer and communications security",
@@ -312,67 +190,6 @@
       "cfpSource": {
         "label": "ACM CCS 2026 CFP",
         "url": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
-      }
-    }
-  },
-  {
-    "id": "4",
-    "name": "NDSS",
-    "fullName": "Network and Distributed System Security Symposium",
-    "url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
-    "area": "Security & Privacy",
-    "observations": [
-      {
-        "name": "Official NDSS 2027 CFP · Summer cycle",
-        "url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": null,
-        "paper": "2026-05-06T23:59:59-12:00",
-        "earlyReject": "2026-06-18",
-        "reviewsReleased": "2026-06-18",
-        "decision": "2026-07-29",
-        "cameraReady": "2026-09-30"
-      }
-    ],
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A*",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/1840/",
-      "checked": "2026-09-14",
-      "matchedTitle": "Usenix Network and Distributed System Security Symposium"
-    },
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Summer submission cycle",
-    "note": "Official NDSS 2027 CFP lists summer and fall submission cycles. This record tracks the summer cycle. Symposium dates: March 22-26, 2027 in Seoul, Republic of Korea.",
-    "cfp": {
-      "topics": [
-        "network security",
-        "distributed systems security",
-        "privacy",
-        "web security"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": "13 pages, excluding ethics, references, and appendices",
-      "location": "Seoul, Republic of Korea",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "Venue website",
-        "url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
-      },
-      "acceptanceRate": "17.9% (2026)",
-      "submissions": "1,481 (2026)",
-      "acceptedPapers": "265 (2026)",
-      "statsSource": {
-        "label": "CS Conf Stats · NDSS",
-        "url": "https://csconfstats.xoveexu.com/conferences/ndss/"
-      },
-      "cfpSource": {
-        "label": "NDSS 2027 CFP",
-        "url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
       }
     }
   },
@@ -438,207 +255,9 @@
     }
   },
   {
-    "id": "5",
     "name": "PETS",
     "fullName": "Privacy Enhancing Technologies Symposium / Proceedings on Privacy Enhancing Technologies",
-    "url": "https://petsymposium.org/cfp27.php",
-    "area": "Security & Privacy",
-    "observations": [
-      {
-        "name": "Official PETS 2027 CFP · Issue 1",
-        "url": "https://petsymposium.org/cfp27.php",
-        "authority": "official",
-        "checked": "2026-12-22",
-        "abstract": null,
-        "paper": "2026-05-31T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": "2026-07-11",
-        "decision": "2026-08-01",
-        "cameraReady": "2026-09-15"
-      }
-    ],
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/1442/",
-      "checked": "2026-09-14",
-      "matchedTitle": "Privacy Enhancing Technologies Symposium (was International Workshop of Privacy Enhancing Technologies)"
-    },
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "PoPETs 2027 Issue 1",
-    "note": "Official PETS 2027 CFP lists four PoPETs issue cycles. This record tracks Issue 1. Revision deadline: September 1, 2026.",
-    "cfp": {
-      "topics": [
-        "privacy enhancing technologies",
-        "privacy attacks",
-        "anonymous communications",
-        "privacy-preserving systems"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Delft, The Netherlands",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "Venue website",
-        "url": "https://petsymposium.org/cfp27.php"
-      },
-      "acceptanceRate": "22.4% (2026)",
-      "submissions": "714 (2026)",
-      "acceptedPapers": "160 (2026)",
-      "statsSource": {
-        "label": "PETS acceptance rates",
-        "url": "https://petsymposium.org/acceptance-rates.php"
-      },
-      "cfpSource": {
-        "label": "PETS 2027 CFP",
-        "url": "https://petsymposium.org/cfp27.php"
-      },
-      "venue": "Delft University of Technology",
-      "venueSource": {
-        "label": "PETS 2027 event page",
-        "url": "https://petsymposium.org/2027/index.php"
-      }
-    }
-  },
-  {
-    "name": "PETS",
-    "fullName": "Privacy Enhancing Technologies Symposium / Proceedings on Privacy Enhancing Technologies",
-    "url": "https://petsymposium.org/cfp27.php",
-    "area": "Security & Privacy",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/1442/",
-      "checked": "2026-09-14",
-      "matchedTitle": "Privacy Enhancing Technologies Symposium (was International Workshop of Privacy Enhancing Technologies)"
-    },
-    "id": "pets-2027-issue-2",
-    "cycle": "PoPETs 2027 Issue 2",
-    "observations": [
-      {
-        "name": "Official PETS 2027 CFP · Issue 2",
-        "url": "https://petsymposium.org/cfp27.php",
-        "authority": "official",
-        "checked": "2026-12-22",
-        "abstract": null,
-        "paper": "2026-08-31T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": "2026-10-10",
-        "decision": "2026-11-01",
-        "cameraReady": "2026-12-15"
-      }
-    ],
-    "note": "Official PETS 2027 CFP lists four PoPETs issue cycles. This record tracks Issue 2. Revision deadline: December 1, 2026.",
-    "cfp": {
-      "topics": [
-        "privacy enhancing technologies",
-        "privacy attacks",
-        "anonymous communications",
-        "privacy-preserving systems"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Delft, The Netherlands",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "Venue website",
-        "url": "https://petsymposium.org/cfp27.php"
-      },
-      "acceptanceRate": "22.4% (2026)",
-      "submissions": "714 (2026)",
-      "acceptedPapers": "160 (2026)",
-      "statsSource": {
-        "label": "PETS acceptance rates",
-        "url": "https://petsymposium.org/acceptance-rates.php"
-      },
-      "cfpSource": {
-        "label": "PETS 2027 CFP",
-        "url": "https://petsymposium.org/cfp27.php"
-      },
-      "venue": "Delft University of Technology",
-      "venueSource": {
-        "label": "PETS 2027 event page",
-        "url": "https://petsymposium.org/2027/index.php"
-      }
-    }
-  },
-  {
-    "name": "PETS",
-    "fullName": "Privacy Enhancing Technologies Symposium / Proceedings on Privacy Enhancing Technologies",
-    "url": "https://petsymposium.org/cfp27.php",
-    "area": "Security & Privacy",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/1442/",
-      "checked": "2026-09-14",
-      "matchedTitle": "Privacy Enhancing Technologies Symposium (was International Workshop of Privacy Enhancing Technologies)"
-    },
-    "id": "pets-2027-issue-3",
-    "cycle": "PoPETs 2027 Issue 3",
-    "observations": [
-      {
-        "name": "Official PETS 2027 CFP · Issue 3",
-        "url": "https://petsymposium.org/cfp27.php",
-        "authority": "official",
-        "checked": "2026-12-22",
-        "abstract": null,
-        "paper": "2026-11-30T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": "2027-01-12",
-        "decision": "2027-02-01",
-        "cameraReady": "2027-03-15"
-      }
-    ],
-    "note": "Official PETS 2027 CFP lists four PoPETs issue cycles. This record tracks Issue 3. Revision deadline: March 1, 2027.",
-    "cfp": {
-      "topics": [
-        "privacy enhancing technologies",
-        "privacy attacks",
-        "anonymous communications",
-        "privacy-preserving systems"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Delft, The Netherlands",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "Venue website",
-        "url": "https://petsymposium.org/cfp27.php"
-      },
-      "acceptanceRate": "22.4% (2026)",
-      "submissions": "714 (2026)",
-      "acceptedPapers": "160 (2026)",
-      "statsSource": {
-        "label": "PETS acceptance rates",
-        "url": "https://petsymposium.org/acceptance-rates.php"
-      },
-      "cfpSource": {
-        "label": "PETS 2027 CFP",
-        "url": "https://petsymposium.org/cfp27.php"
-      },
-      "venue": "Delft University of Technology",
-      "venueSource": {
-        "label": "PETS 2027 event page",
-        "url": "https://petsymposium.org/2027/index.php"
-      }
-    }
-  },
-  {
-    "name": "PETS",
-    "fullName": "Privacy Enhancing Technologies Symposium / Proceedings on Privacy Enhancing Technologies",
-    "url": "https://petsymposium.org/cfp27.php",
+    "url": "https://petsymposium.org/2027/index.php",
     "area": "Security & Privacy",
     "year": 2027,
     "timezone": "AoE (UTC−12)",
@@ -667,7 +286,7 @@
         "cameraReady": "2027-06-15"
       }
     ],
-    "note": "PoPETs Issue 4 is the next 2027 submission cycle. The firm paper deadline is February 28, 2027 (AoE). PETS 2027 will meet in person at Delft University of Technology, Delft, The Netherlands.",
+    "note": "PoPETs Issue 4 is the latest listed 2027 submission cycle. The firm paper deadline is February 28, 2027 (AoE). PETS 2027 will meet in person in Delft, The Netherlands; the official event page has not named a specific venue.",
     "cfp": {
       "topics": [
         "privacy enhancing technologies",
@@ -694,7 +313,7 @@
         "label": "PETS 2027 CFP",
         "url": "https://petsymposium.org/cfp27.php"
       },
-      "venue": "Delft University of Technology",
+      "venue": null,
       "venueSource": {
         "label": "PETS 2027 event page",
         "url": "https://petsymposium.org/2027/index.php"
@@ -842,130 +461,14 @@
       "checked": "2026-09-14",
       "matchedTitle": "IEEE Computer Security Foundations Symposium (was CSFW)"
     },
-    "id": "csf-2027-summer",
-    "cycle": "Summer submission cycle",
-    "observations": [
-      {
-        "name": "Official CSF 2027 important dates",
-        "url": "https://www.ieee-security.org/TC/CSF2027/",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": null,
-        "paper": "2026-08-03T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2026-10-07",
-        "cameraReady": null
-      }
-    ],
-    "note": "Official CSF 2027 page lists summer, fall and winter submission cycles. This record tracks the summer cycle.",
-    "cfp": {
-      "topics": [
-        "computer security foundations",
-        "formal methods",
-        "privacy foundations",
-        "security theory"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Tokyo, Japan",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "IEEE Xplore / IEEE Computer Society",
-        "url": "https://ieeexplore.ieee.org/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": {
-        "label": "CSF 2027 page",
-        "url": "https://www.ieee-security.org/TC/CSF2027/"
-      }
-    }
-  },
-  {
-    "id": "8",
-    "name": "CSF",
-    "fullName": "IEEE Computer Security Foundations Symposium",
-    "url": "https://www.ieee-security.org/TC/CSF2027/",
-    "area": "Security & Privacy",
-    "observations": [
-      {
-        "name": "Official CSF 2027 important dates",
-        "url": "https://www.ieee-security.org/TC/CSF2027/",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": null,
-        "paper": "2026-10-15T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2026-12-14",
-        "cameraReady": null
-      }
-    ],
-    "year": 2027,
-    "note": "Official CSF 2027 page lists summer, fall and winter submission cycles. This record tracks the fall cycle.",
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/599/",
-      "checked": "2026-09-14",
-      "matchedTitle": "IEEE Computer Security Foundations Symposium (was CSFW)"
-    },
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Fall submission cycle",
-    "cfp": {
-      "topics": [
-        "computer security foundations",
-        "formal methods",
-        "privacy foundations",
-        "security theory"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Tokyo, Japan",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "IEEE Xplore / IEEE Computer Society",
-        "url": "https://ieeexplore.ieee.org/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": {
-        "label": "CSF 2027 page",
-        "url": "https://www.ieee-security.org/TC/CSF2027/"
-      }
-    }
-  },
-  {
-    "name": "CSF",
-    "fullName": "IEEE Computer Security Foundations Symposium",
-    "url": "https://www.ieee-security.org/TC/CSF2027/",
-    "area": "Security & Privacy",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/599/",
-      "checked": "2026-09-14",
-      "matchedTitle": "IEEE Computer Security Foundations Symposium (was CSFW)"
-    },
     "id": "csf-2027-winter",
     "cycle": "Winter submission cycle",
     "observations": [
       {
         "name": "Official CSF 2027 important dates",
-        "url": "https://www.ieee-security.org/TC/CSF2027/",
+        "url": "https://www.ieee-security.org/TC/CSF2027/cfp.html",
         "authority": "official",
-        "checked": "2026-09-14",
+        "checked": "2026-12-22",
         "abstract": null,
         "paper": "2027-01-28T23:59:59-12:00",
         "earlyReject": null,
@@ -995,8 +498,8 @@
       "acceptedPapers": null,
       "statsSource": null,
       "cfpSource": {
-        "label": "CSF 2027 page",
-        "url": "https://www.ieee-security.org/TC/CSF2027/"
+        "label": "CSF 2027 Call for Papers",
+        "url": "https://www.ieee-security.org/TC/CSF2027/cfp.html"
       }
     }
   },
@@ -1056,61 +559,6 @@
     }
   },
   {
-    "id": "10",
-    "name": "ESORICS",
-    "fullName": "European Symposium on Research in Computer Security",
-    "url": "https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers?authuser=0",
-    "area": "Security & Privacy",
-    "observations": [
-      {
-        "name": "Official ESORICS 2026 CFP · Winter cycle",
-        "url": "https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers?authuser=0",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": null,
-        "paper": "2026-01-09T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2026-03-10",
-        "cameraReady": "2026-03-24"
-      }
-    ],
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/515/",
-      "checked": "2026-09-14",
-      "matchedTitle": "European Symposium On Research In Computer Security"
-    },
-    "year": 2026,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Winter cycle",
-    "note": "Official ESORICS 2026 CFP lists two review cycles. This record tracks the winter cycle.",
-    "cfp": {
-      "topics": [
-        "computer security",
-        "privacy",
-        "cryptography",
-        "systems security"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": null,
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "IEEE Xplore / IEEE Computer Society",
-        "url": "https://ieeexplore.ieee.org/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": null
-    }
-  },
-  {
     "name": "ESORICS",
     "fullName": "European Symposium on Research in Computer Security",
     "url": "https://sites.google.com/di.uniroma1.it/esorics2026/call-for/papers?authuser=0",
@@ -1142,7 +590,7 @@
         "cameraReady": "2026-06-26"
       }
     ],
-    "note": "Official ESORICS 2026 CFP lists two review cycles. This record tracks the spring cycle.",
+    "note": "Latest listed ESORICS 2026 submission cycle: Spring.",
     "cfp": {
       "topics": [
         "computer security",
@@ -1157,61 +605,6 @@
       "proceedingsSource": {
         "label": "IEEE Xplore / IEEE Computer Society",
         "url": "https://ieeexplore.ieee.org/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": null
-    }
-  },
-  {
-    "id": "11",
-    "name": "AsiaCCS",
-    "fullName": "ACM Asia Conference on Computer and Communications Security",
-    "url": "https://asiaccs2027.cityu.edu.mo/important-dates/index.html",
-    "area": "Security & Privacy",
-    "observations": [
-      {
-        "name": "Official ASIACCS 2027 dates · Cycle 1",
-        "url": "https://asiaccs2027.cityu.edu.mo/important-dates/index.html",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": null,
-        "paper": "2026-08-21T23:59:59-12:00",
-        "earlyReject": "2026-09-25",
-        "reviewsReleased": "2026-10-26",
-        "decision": "2026-11-13",
-        "cameraReady": "2026-12-11"
-      }
-    ],
-    "year": 2027,
-    "note": "Official ASIACCS 2027 page lists two submission cycles. This record tracks Cycle 1. Conference dates: July 12-16, 2027 in Macau.",
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/61/",
-      "checked": "2026-09-14",
-      "matchedTitle": "Asia Conference on Information, Computer and Communications Security"
-    },
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Cycle 1",
-    "cfp": {
-      "topics": [
-        "computer and communications security",
-        "privacy",
-        "systems security",
-        "security applications"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Macau",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "ACM Digital Library",
-        "url": "https://dl.acm.org/"
       },
       "acceptanceRate": null,
       "submissions": null,
@@ -2108,69 +1501,6 @@
     }
   },
   {
-    "id": "icissp-2027-stage-1",
-    "name": "ICISSP",
-    "fullName": "International Conference on Information Systems Security and Privacy",
-    "url": "https://icissp.scitevents.org/",
-    "area": "Security & Privacy",
-    "type": "conference",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Regular papers · Stage 1",
-    "note": "Broad topical fit: the CFP includes AI and machine learning for security, vulnerability analysis and countermeasures. The dedicated Important Dates page differs from the Call for Papers page; this tracker follows the Important Dates page. 2027 main-paper deadlines have passed.",
-    "observations": [
-      {
-        "name": "Official important dates",
-        "url": "https://icissp.scitevents.org/ImportantDates.aspx",
-        "authority": "official",
-        "checked": "2026-12-22",
-        "abstract": null,
-        "paper": "2026-09-29T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2026-11-18",
-        "cameraReady": "2026-12-02"
-      }
-    ],
-    "rank": {
-      "system": "CORE",
-      "value": "C",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/2234/",
-      "checked": "2026-09-14",
-      "matchedTitle": "International Conference on Information Systems Security and Privacy"
-    },
-    "cfp": {
-      "topics": [
-        "information systems security",
-        "privacy",
-        "trust",
-        "security engineering"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Valletta, Malta",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "SciTePress Digital Library",
-        "url": "https://www.scitepress.org/DigitalLibrary/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": {
-        "label": "ICISSP 2027 Call for Papers",
-        "url": "https://icissp.scitevents.org/CallForPapers.aspx"
-      },
-      "venue": "Grand Hotel Excelsior",
-      "venueSource": {
-        "label": "ICISSP 2027 conference venue",
-        "url": "https://icissp.scitevents.org/ConferenceVenue.aspx"
-      }
-    }
-  },
-  {
     "id": "icissp-2027-stage-2",
     "name": "ICISSP",
     "fullName": "International Conference on Information Systems Security and Privacy",
@@ -2230,69 +1560,6 @@
       "venueSource": {
         "label": "ICISSP 2027 conference venue",
         "url": "https://icissp.scitevents.org/ConferenceVenue.aspx"
-      }
-    }
-  },
-  {
-    "id": "icaart-2027-stage-1",
-    "name": "ICAART",
-    "fullName": "International Conference on Agents and Artificial Intelligence",
-    "url": "https://icaart.scitevents.org/",
-    "area": "Machine Learning",
-    "type": "conference",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Regular papers · Stage 1",
-    "note": "Relevant broader AI venue: the CFP explicitly lists large language models, intelligence and cybersecurity, and privacy, safety and security issues. The dedicated Important Dates page differs from the Call for Papers page; this tracker follows the Important Dates page. 2027 main-paper deadlines have passed.",
-    "observations": [
-      {
-        "name": "Official important dates",
-        "url": "https://icaart.scitevents.org/ImportantDates.aspx",
-        "authority": "official",
-        "checked": "2026-12-22",
-        "abstract": null,
-        "paper": "2026-09-29T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2026-11-13",
-        "cameraReady": "2026-11-27"
-      }
-    ],
-    "rank": {
-      "system": "CORE",
-      "value": "B",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/902/",
-      "checked": "2026-09-14",
-      "matchedTitle": "International Conference on Agents and Artificial Intelligence"
-    },
-    "cfp": {
-      "topics": [
-        "agents",
-        "artificial intelligence",
-        "machine learning",
-        "NLP and LLMs"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Valletta, Malta",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "SciTePress Digital Library",
-        "url": "https://www.scitepress.org/DigitalLibrary/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": {
-        "label": "ICAART 2027 Call for Papers",
-        "url": "https://icaart.scitevents.org/CallForPapers.aspx"
-      },
-      "venue": "Grand Hotel Excelsior",
-      "venueSource": {
-        "label": "ICAART 2027 conference venue",
-        "url": "https://icaart.scitevents.org/ConferenceVenue.aspx"
       }
     }
   },
@@ -2360,61 +1627,6 @@
     }
   },
   {
-    "id": "iotbds-2027-stage-1",
-    "name": "IoTBDS",
-    "fullName": "International Conference on Internet of Things, Big Data and Security",
-    "url": "https://iotbds.scitevents.org/",
-    "area": "Systems & IoT",
-    "type": "conference",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Regular papers · Stage 1",
-    "note": "The official dates page does not list separate abstract registration, early-reject, or review-release dates for this paper stage. Its Abstracts Track is a separate submission track.",
-    "observations": [
-      {
-        "name": "Official important dates",
-        "url": "https://iotbds.scitevents.org/ImportantDates.aspx",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": null,
-        "paper": "2026-11-17T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2027-01-15",
-        "cameraReady": "2027-01-27"
-      }
-    ],
-    "rank": {
-      "system": "CORE",
-      "value": "C",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/2301/",
-      "checked": "2026-09-14",
-      "matchedTitle": "International Conference on Internet of Things, Big Data and Security"
-    },
-    "cfp": {
-      "topics": [
-        "Internet of Things",
-        "big data",
-        "systems security",
-        "data analytics"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Valletta, Malta",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "SciTePress Digital Library",
-        "url": "https://www.scitepress.org/DigitalLibrary/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": null
-    }
-  },
-  {
     "id": "iotbds-2027-stage-2",
     "name": "IoTBDS",
     "fullName": "International Conference on Internet of Things, Big Data and Security",
@@ -2424,15 +1636,15 @@
     "year": 2027,
     "timezone": "AoE (UTC−12)",
     "cycle": "Position / regular papers · Stage 2",
-    "note": "The official dates page does not list separate abstract registration, early-reject, or review-release dates for this paper stage. Its Abstracts Track is a separate submission track.",
+    "note": "The official Important Dates page extends the Stage 2 paper deadline to January 4, 2027 (AoE). The Abstracts Track is a separate submission track.",
     "observations": [
       {
         "name": "Official important dates",
         "url": "https://iotbds.scitevents.org/ImportantDates.aspx",
         "authority": "official",
-        "checked": "2026-09-14",
+        "checked": "2026-12-22",
         "abstract": null,
-        "paper": "2026-12-21T23:59:59-12:00",
+        "paper": "2027-01-04T23:59:59-12:00",
         "earlyReject": null,
         "reviewsReleased": null,
         "decision": "2027-02-15",
@@ -2466,62 +1678,10 @@
       "submissions": null,
       "acceptedPapers": null,
       "statsSource": null,
-      "cfpSource": null
-    }
-  },
-  {
-    "id": "closer-2027-stage-1",
-    "name": "CLOSER",
-    "fullName": "International Conference on Cloud Computing and Services Science",
-    "url": "https://closer.scitevents.org/",
-    "area": "Systems & IoT",
-    "type": "conference",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Regular papers · Stage 1",
-    "note": "The official dates page does not list separate abstract registration, early-reject, or review-release dates for this paper stage. Its Abstracts Track is a separate submission track.",
-    "observations": [
-      {
-        "name": "Official important dates",
-        "url": "https://closer.scitevents.org/ImportantDates.aspx",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": null,
-        "paper": "2026-11-17T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2027-01-15",
-        "cameraReady": "2027-01-27"
+      "cfpSource": {
+        "label": "IoTBDS 2027 Call for Papers",
+        "url": "https://iotbds.scitevents.org/CallForPapers.aspx"
       }
-    ],
-    "rank": {
-      "system": "CORE",
-      "value": "C",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/2300/",
-      "checked": "2026-09-14",
-      "matchedTitle": "International Conference on Cloud Computing and Services Science"
-    },
-    "cfp": {
-      "topics": [
-        "cloud computing",
-        "services science",
-        "secure deployment",
-        "distributed systems"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Valletta, Malta",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "SciTePress Digital Library",
-        "url": "https://www.scitepress.org/DigitalLibrary/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": null
     }
   },
   {
@@ -2534,15 +1694,15 @@
     "year": 2027,
     "timezone": "AoE (UTC−12)",
     "cycle": "Position / regular papers · Stage 2",
-    "note": "The official dates page does not list separate abstract registration, early-reject, or review-release dates for this paper stage. Its Abstracts Track is a separate submission track.",
+    "note": "The official Important Dates page extends the Stage 2 paper deadline to January 4, 2027 (AoE). The Abstracts Track is a separate submission track.",
     "observations": [
       {
         "name": "Official important dates",
         "url": "https://closer.scitevents.org/ImportantDates.aspx",
         "authority": "official",
-        "checked": "2026-09-14",
+        "checked": "2026-12-22",
         "abstract": null,
-        "paper": "2026-12-21T23:59:59-12:00",
+        "paper": "2027-01-04T23:59:59-12:00",
         "earlyReject": null,
         "reviewsReleased": null,
         "decision": "2027-02-15",
@@ -2576,62 +1736,10 @@
       "submissions": null,
       "acceptedPapers": null,
       "statsSource": null,
-      "cfpSource": null
-    }
-  },
-  {
-    "id": "icpram-2027-stage-1",
-    "name": "ICPRAM",
-    "fullName": "International Conference on Pattern Recognition Applications and Methods",
-    "url": "https://icpram.scitevents.org/",
-    "area": "Machine Learning",
-    "type": "conference",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Regular papers · Stage 1",
-    "note": "The official dates page does not list separate abstract registration, early-reject, or review-release dates for this paper stage. Its Abstracts Track is a separate submission track.",
-    "observations": [
-      {
-        "name": "Official important dates",
-        "url": "https://icpram.scitevents.org/ImportantDates.aspx",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "abstract": null,
-        "paper": "2026-09-29T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2026-11-13",
-        "cameraReady": "2026-11-27"
+      "cfpSource": {
+        "label": "CLOSER 2027 Call for Papers",
+        "url": "https://closer.scitevents.org/CallForPapers.aspx"
       }
-    ],
-    "rank": {
-      "system": "CORE",
-      "value": "C",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/2230/",
-      "checked": "2026-09-14",
-      "matchedTitle": "International Conference on Pattern Recognition Applications and Methods"
-    },
-    "cfp": {
-      "topics": [
-        "pattern recognition",
-        "machine learning",
-        "applications",
-        "methods"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Valletta, Malta",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "SciTePress Digital Library",
-        "url": "https://www.scitepress.org/DigitalLibrary/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": null
     }
   },
   {
@@ -2650,7 +1758,7 @@
         "name": "Official important dates",
         "url": "https://icpram.scitevents.org/ImportantDates.aspx",
         "authority": "official",
-        "checked": "2026-09-14",
+        "checked": "2026-12-22",
         "abstract": null,
         "paper": "2026-10-22T23:59:59-12:00",
         "earlyReject": null,
@@ -2686,69 +1794,9 @@
       "submissions": null,
       "acceptedPapers": null,
       "statsSource": null,
-      "cfpSource": null
-    }
-  },
-  {
-    "id": "secrypt-2027-stage-1",
-    "name": "SECRYPT",
-    "fullName": "International Conference on Security and Cryptography",
-    "url": "https://secrypt.scitevents.org/",
-    "area": "Security & Privacy",
-    "type": "conference",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "cycle": "Regular papers · Stage 1",
-    "note": "Strong topical fit: the official CFP has a Security and AI/Machine Learning area that explicitly includes adversarial machine learning, attacks on machine learning, and security vulnerabilities of large language models. The venue page lists Precise House Mantegna Roma; the CFP text also refers to Barceló Aran Mantegna Hotel.",
-    "observations": [
-      {
-        "name": "Official important dates",
-        "url": "https://secrypt.scitevents.org/ImportantDates.aspx",
-        "authority": "official",
-        "checked": "2026-12-22",
-        "abstract": null,
-        "paper": "2027-02-16T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2027-04-09",
-        "cameraReady": "2027-04-21"
-      }
-    ],
-    "rank": {
-      "system": "CORE",
-      "value": "C",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/1076/",
-      "checked": "2026-09-14",
-      "matchedTitle": "International Conference on Information Security and Cryptography"
-    },
-    "cfp": {
-      "topics": [
-        "information security",
-        "cryptography",
-        "privacy",
-        "security engineering"
-      ],
-      "submissionFormat": "Conference paper submission through the official CFP/submission page",
-      "pageLimit": null,
-      "location": "Rome, Italy",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "SciTePress Digital Library",
-        "url": "https://www.scitepress.org/DigitalLibrary/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
       "cfpSource": {
-        "label": "SECRYPT 2027 Call for Papers",
-        "url": "https://secrypt.scitevents.org/CallForPapers.aspx"
-      },
-      "venue": "Precise House Mantegna Roma",
-      "venueSource": {
-        "label": "SECRYPT 2027 conference venue",
-        "url": "https://secrypt.scitevents.org/ConferenceVenue.aspx"
+        "label": "ICPRAM 2027 Call for Papers",
+        "url": "https://icpram.scitevents.org/CallForPapers.aspx"
       }
     }
   },
@@ -3655,68 +2703,6 @@
     }
   },
   {
-    "id": "icaic-2027",
-    "name": "ICAIC",
-    "fullName": "IEEE International Conference on AI in Cybersecurity",
-    "area": "Security & Privacy",
-    "url": "https://icaic.gyancity.com/cfp.html",
-    "type": "conference",
-    "year": 2027,
-    "timezone": "Not specified by official source",
-    "cycle": "Main conference",
-    "note": "6th edition: March 3–5, 2027, University of Houston, USA. Acceptance notification follows review; no fixed date is published. Registration: January 15, 2027. Use the official IEEE conference template linked from the submission instructions. No paper cutoff time or time zone is specified.",
-    "observations": [
-      {
-        "name": "Official CFP / submission dates",
-        "url": "https://icaic.gyancity.com/cfp.html",
-        "authority": "official",
-        "checked": "2026-09-14",
-        "paper": "2026-12-30",
-        "abstract": null,
-        "decision": null,
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "cameraReady": null
-      },
-      {
-        "name": "Official IEEE template and submission instructions",
-        "url": "https://icaic.gyancity.com/submission.html",
-        "authority": "official",
-        "checked": "2026-09-14"
-      }
-    ],
-    "rank": {
-      "system": "CORE",
-      "value": null,
-      "edition": "ICORE2026",
-      "status": "No matching entry found",
-      "checked": "2026-09-14",
-      "url": "https://portal.core.edu.au/conf-ranks/?search=ICAIC&by=all&source=ICORE2026",
-      "note": "No matching entry found by acronym or title search. IEEE publication does not establish a CORE grade."
-    },
-    "cfp": {
-      "topics": [
-        "AI in cybersecurity",
-        "security analytics",
-        "machine learning",
-        "cybersecurity"
-      ],
-      "submissionFormat": "IEEE conference-template paper",
-      "pageLimit": null,
-      "location": "Houston, USA",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "IEEE Xplore / IEEE Computer Society",
-        "url": "https://ieeexplore.ieee.org/"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": null
-    }
-  },
-  {
     "id": "aaiml-2027",
     "name": "AAIML",
     "fullName": "International Conference on Advances in Artificial Intelligence and Machine Learning",
@@ -3775,71 +2761,7 @@
   {
     "name": "ESORICS",
     "fullName": "European Symposium on Research in Computer Security",
-    "url": "https://www.esorics2027.org/call-for/papers",
-    "area": "Security & Privacy",
-    "year": 2027,
-    "timezone": "AoE (UTC−12)",
-    "type": "conference",
-    "rank": {
-      "system": "CORE",
-      "value": "A",
-      "edition": "ICORE2026",
-      "url": "https://portal.core.edu.au/conf-ranks/515/",
-      "checked": "2026-09-14",
-      "matchedTitle": "European Symposium On Research In Computer Security"
-    },
-    "cfp": {
-      "topics": [
-        "AI security and trustworthy machine learning",
-        "security and privacy of AI/ML systems",
-        "computer security",
-        "privacy",
-        "systems security"
-      ],
-      "submissionFormat": "Conference paper submission via EasyChair; single-blind review",
-      "pageLimit": "16 pages excluding bibliography and well-marked appendices; 20 pages maximum total",
-      "location": "Vienna, Austria",
-      "venue": "University of Vienna, main building",
-      "proceedingsUrl": null,
-      "proceedingsSource": {
-        "label": "Springer LNCS",
-        "url": "https://link.springer.com/conference/esorics"
-      },
-      "acceptanceRate": null,
-      "submissions": null,
-      "acceptedPapers": null,
-      "statsSource": null,
-      "cfpSource": {
-        "label": "ESORICS 2027 CFP",
-        "url": "https://www.esorics2027.org/call-for/papers"
-      },
-      "venueSource": {
-        "label": "ESORICS 2027 venue and dates",
-        "url": "https://www.esorics2027.org/attend/location-venue"
-      }
-    },
-    "id": "esorics-2027-winter",
-    "cycle": "Winter cycle",
-    "note": "Official ESORICS 2027 CFP lists two review cycles; this record tracks the winter cycle. Conference dates: September 13–17, 2027, at the University of Vienna. The CFP explicitly includes security and privacy of machine-learning and AI systems.",
-    "observations": [
-      {
-        "name": "Official ESORICS 2027 CFP · Winter cycle",
-        "url": "https://www.esorics2027.org/call-for/papers",
-        "authority": "official",
-        "checked": "2026-12-22",
-        "abstract": null,
-        "paper": "2027-01-08T23:59:59-12:00",
-        "earlyReject": null,
-        "reviewsReleased": null,
-        "decision": "2027-03-10",
-        "cameraReady": "2027-03-24"
-      }
-    ]
-  },
-  {
-    "name": "ESORICS",
-    "fullName": "European Symposium on Research in Computer Security",
-    "url": "https://www.esorics2027.org/call-for/papers",
+    "url": "https://www.esorics2027.org/",
     "area": "Security & Privacy",
     "year": 2027,
     "timezone": "AoE (UTC−12)",
@@ -3884,7 +2806,7 @@
     },
     "id": "esorics-2027-spring",
     "cycle": "Spring cycle",
-    "note": "Official ESORICS 2027 CFP lists two review cycles; this record tracks the spring cycle. Conference dates: September 13–17, 2027, at the University of Vienna. The CFP explicitly includes security and privacy of machine-learning and AI systems.",
+    "note": "Latest listed ESORICS 2027 submission cycle: Spring. Conference dates are September 13–17, 2027 at the University of Vienna; the CFP includes security and privacy of AI/ML systems.",
     "observations": [
       {
         "name": "Official ESORICS 2027 CFP · Spring cycle",
@@ -3918,7 +2840,7 @@
       "url": "https://portal.core.edu.au/conf-ranks/",
       "checked": "2026-12-22"
     },
-    "note": "Upcoming IEEE AI/cybersecurity venue with an active paper call. Its official site lists AI in cybersecurity, general AI and cybersecurity, ethical hacking, penetration testing, threat hunting and malware analysis. The deadline time zone is not stated on the official page.",
+    "note": "Relevant general AI and cybersecurity venue. Its official topics include AI in cybersecurity, general AI and cybersecurity, ethical hacking, penetration testing, threat hunting, and malware analysis; the site does not name LLM-specific attacks as a track. Paper deadline: December 30, 2026; regular registration: January 15, 2027. The paper deadline time zone is not stated by the official source.",
     "observations": [
       {
         "name": "Official ICAIC 2027 dates",
@@ -3936,11 +2858,12 @@
     "cfp": {
       "topics": [
         "AI in cybersecurity",
-        "generative AI and machine-learning security",
+        "general AI and cybersecurity",
         "ethical hacking and penetration testing",
-        "threat hunting and malware analysis"
+        "threat hunting and bug bounty",
+        "malware analysis and digital forensics"
       ],
-      "submissionFormat": "Original research using the IEEE conference template via Microsoft CMT",
+      "submissionFormat": "IEEE conference-template paper via Microsoft CMT",
       "pageLimit": null,
       "location": "Houston, Texas, USA",
       "venue": "University of Houston",
@@ -3967,7 +2890,7 @@
     "id": "ieee-icad-2027",
     "name": "IEEE ICAD",
     "fullName": "IEEE International Conference on AI & Data Analytics",
-    "url": "https://ieee-icad.org/icad-call-for-papers/",
+    "url": "https://ieee-icad.org/",
     "area": "Security & Privacy",
     "year": 2027,
     "timezone": "Not stated by source",
